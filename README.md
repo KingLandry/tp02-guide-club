@@ -1,2 +1,2 @@
 # Guide du club
-Le club se réunit chaque mercredi.
+Le club se réunit chaque mercredi. 
